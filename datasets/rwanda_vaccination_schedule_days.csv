@@ -1,0 +1,22 @@
+Vaccine,AgeStart_days,AgeEnd_days,Doses,TargetGroup
+BCG (Tuberculosis),0.0,7.0,1,Infant
+OPV (Oral Polio Vaccine),0.0,7.0,1,Infant
+OPV (Oral Polio Vaccine),42.0,69.0,2,Infant
+OPV (Oral Polio Vaccine),70.0,97.0,3,Infant
+OPV (Oral Polio Vaccine),98.0,125.0,4,Infant
+Pentavalent (DTP-HepB-Hib),42.0,69.0,1,Infant
+Pentavalent (DTP-HepB-Hib),70.0,97.0,2,Infant
+Pentavalent (DTP-HepB-Hib),98.0,125.0,3,Infant
+PCV (Pneumococcal Conjugate),42.0,69.0,1,Infant
+PCV (Pneumococcal Conjugate),70.0,97.0,2,Infant
+PCV (Pneumococcal Conjugate),98.0,125.0,3,Infant
+Rotavirus,42.0,69.0,1,Infant
+Rotavirus,70.0,97.0,2,Infant
+Rotavirus,98.0,125.0,3,Infant
+Measles-Rubella (MR),270.0,364.0,1,Infant
+Measles (2nd dose),450.0,544.0,1,Infant
+Tetanus Toxoid (TT),,,2–5,Pregnant Women
+HPV (Human Papillomavirus),3285.0,5110.0,2,Girls 9-14 yrs
+COVID-19 (Pfizer Pediatric),1825.0,4015.0,2,Children 5–11 yrs
+Yellow Fever,365.0,,1,>12 months/travelers
+Marburg,,,1,At-risk (outbreak)
